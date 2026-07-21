@@ -1,0 +1,226 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: black;
+}
+
+.navbar{
+    background-color: black;
+    color: white;
+}
+span{
+    color:red;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.navbar div a{
+    color: white;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+.navbar div ul a:hover{
+    background-color: rgb(187, 24, 24);
+}
+
+
+/* header */
+header{
+    background-image: url('../img/Sporty\ man\ workout\ with\ kettlebell_\ Sports\ banner.\ Horizontal\ copy\ space\ background');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+header div h1{
+    font-size: 50px;
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header div p{
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    opacity: 0.6;
+}
+
+/* About section */
+.about {
+    background-color: black;
+    color: white;
+    padding: 40px 0;
+}
+.about img{
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    
+}
+.about div h2{
+    margin: 20px 0;
+    font-size: 50px;
+    font-weight: bold;
+    font-family:'Courier New', Courier, monospace
+}
+.about div p{
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    line-height: 2;
+    opacity: 0.6;
+}
+
+
+/* services section */
+.services{
+    background-color: black;
+    color: white;
+    padding: 40px 0;
+}
+.services hr{
+    width: 100px;
+    border: 2px solid rgb(211, 57, 57);
+    text-align: center; 
+    margin: 20px auto;
+
+}
+.services div{
+    padding: 20px;
+}
+.services div div:hover{
+    transform:scale(1.1);
+    transition: 0.3s;
+}
+.services div p i{ 
+    font-size: 50px;
+    color:rgb(187, 24, 24);
+}
+.services div p i:hover{ 
+    color: rgb(255, 255, 255);
+    transition: 0.3s;
+}
+.services .card{
+    width: 400px;
+    height: 300px;
+}
+.services h3{
+    font-size: 25px;
+    font-weight: bold;
+}
+.services p{
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    line-height: 2;
+    opacity: 0.6;
+}
+
+
+
+/* package section */
+
+.packages{
+    background-color: black;
+    color: white;
+    padding: 40px 0;
+}
+.packages h1{
+    font-size: 50px;
+    font-weight: bold;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+}   
+.packages hr{
+    width: 100px;
+    border: 2px solid rgb(211, 57, 57);
+    text-align: center; 
+    margin: 20px auto;
+}
+.packages .card:hover{
+    transform:scale(1.1);
+    transition: 0.3s;
+}
+
+.packages .card-title{
+    text-align: center;
+}
+.packages h5{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(187, 24, 24);
+}
+.packages h3{
+    font-size: 50px;
+    font-weight: bold;
+    font-family:'Times New Roman', Times, serif;
+}
+.packages .card-text{
+    padding: 20px;
+}
+.packages .card-text p{
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    line-height: 2;
+    opacity: 0.6;
+}
+.packages .card-text p i{
+    color: rgb(187, 24, 24);
+    font-size: 20px;
+}
+.packages .card-text p i:hover{
+    color: rgb(255, 255, 255);
+    transition: 0.3s;
+}
+.packages a{
+    display: block;
+    width: 100%;
+    margin: 20px auto;
+    padding: 10px;
+    text-align: center;
+    background-color: transparent;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+}
+.packages a:hover{
+    background-color: rgb(187, 24, 24);
+    transition: 0.3s;
+}
+
+/* footer section */
+.footer{
+    background-color: black;
+    color: white;
+    padding: 40px 0;
+}
+.footer h2{
+    font-size: 50px;
+    font-weight: bold;
+    font-family:'Times New Roman', Times, serif;
+}
+.footer h2 span{
+    color: rgb(187, 24, 24);
+}
+.footer p{
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    line-height: 2;
+    opacity: 0.6;
+}
+.footer .icon-link-hover a{
+    color: rgb(193, 10, 10);
+    font-size: 30px;
+
+}
+.footer .icon-link-hover a:hover{
+    color:white;
+    transition: 0.3s;
+}
+.footer .ico i{
+    color: rgb(187, 24, 24);
+    font-size: 20px;
+}   
+.footer .ico i:hover{
+    color: rgb(255, 255, 255);
+    transition: 0.3s;
+}
